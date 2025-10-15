@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+    All Posts 
+{% endblock %}
+
+{% block css_files %}
+    <link rel = "stylesheet" href = "{% static "travel/all_posts.css" %}"/>
+{% endblock %}
+
+{% block content %}
+    <section id = "all-posts">
+
+        <div class = "button-position">
+            <a href = "{% url "home-page-name" %}" class = "my-button">
+                Home Page
+            </a>
+        </div>
+
+        <h2>
+            My Adventures!!!
+        </h2>
+
+        <ul>
+            {% for post in all_posts %}
+            {% comment %} In above line all_posts means posts_data, but since we cannot write
+            posts_data directly, we defined a variable views.py file in all_posts function, 
+            such as "all_posts": posts_data. {% endcomment %}
+                <li>
+                    <a href = "{% url "single-post-name" slug=post.slug %}">
+                    <img src="{% static post.image %}" alt="{{ post.title }}">
+                    <h3>{{ post.title }}</h3>
+                    </a>
+                    <p>By {{ post.author }} on {{ post.date }}
+                </li>
+            {% endfor %}
+        </ul>
+    </section>     
+{% endblock %}
+
+

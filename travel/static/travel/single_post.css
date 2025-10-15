@@ -1,0 +1,32 @@
+body {
+  background-color: #FFF7F1;
+}
+
+.my-button {
+  background-color: #86A788;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  /* margin: 4px 2px; */
+  margin: 20px 2px 4px 2px;
+  text-decoration: none;
+}
+
+.button-position {
+  text-align: right;
+  margin: 20px;
+}
+
+.my-button:hover, 
+.my-button:active {
+  background-color: #99b39a;
+  transform: scale(1.05);
+}
+
+.content {
+  font-size: 1.15rem;
+}
+
+

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+    {{ post.title }}
+{% endblock %}
+
+{% block css_files %}
+    {% comment %} <link rel = "stylesheet" href = "{% static "travel/single_post.css" %}"/> {% endcomment %}
+    <link rel="stylesheet" href="{% static 'travel/single_post.css' %}?v=1">
+
+{% endblock %}
+
+{% block content %}
+
+    <div class = "button-position">
+        <a href = "{% url "all-posts-name" %}" class = "my-button">
+                All Posts
+        </a>
+    </div>
+
+    <h2>{{ post.title }}</h2>
+
+    <main class = "content">
+        {{ post.content|linebreaks }}
+    </main>
+
+{% endblock %}
+
+

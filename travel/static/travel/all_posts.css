@@ -1,0 +1,76 @@
+body {
+  background-color: #FFF7F1;
+}
+
+#all-posts h2 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+/* #all-posts a {
+  height: 22rem;
+  transform-origin: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  background-color: white;
+} */
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 10;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.5rem;
+}
+
+#all-posts  li img {
+  width: 16rem;
+  height: 18rem;
+  border-radius: 12px;
+  border: 2 px solid white;
+  margin-bottom: 1rem;
+  /* border-radius: 999px; */
+  object-fit: cover;
+}
+
+#all-posts li p {
+  margin: 0 1rem 1rem 6rem;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+#all-posts li a {
+  text-decoration: none;
+}
+
+#all-posts li:hover {
+  transform: scale (1.10);
+  transition: transform 0.3s ease-in-out;
+}
+
+.my-button {
+  background-color: #86A788;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  /* margin: 4px 2px; */
+  margin: 20px 2px 4px 2px;
+  text-decoration: none;
+}
+
+.button-position {
+  text-align: left;
+  margin: 20px;
+}
+
+.my-button:hover, 
+.my-button:active {
+  background-color: #99b39a;
+  transform: scale(1.05);
+}
+
+
+

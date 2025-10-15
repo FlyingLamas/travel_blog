@@ -1,0 +1,46 @@
+body {
+    background-color: #FFF7F1;
+}
+
+#welcome {
+  margin: 3rem auto 3rem auto;
+  padding: 2rem;
+  width: 90%;
+  max-width: 120rem;
+  border-radius: 16px;
+  background-color: #E78895;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  height: 10rem;
+}
+
+#welcome h1 {
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.my-button {
+  background-color: #86A788;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  /* margin: 4px 2px; */
+  margin: 20px 2px 4px 2px;
+  text-decoration: none;
+}
+
+.button-position {
+  text-align: right;
+  margin: 20px;
+}
+
+.my-button:hover, 
+.my-button:active {
+  background-color: #99b39a;
+  transform: scale(1.05);
+}
+
+
